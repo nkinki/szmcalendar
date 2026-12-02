@@ -227,59 +227,71 @@ export function renderMarkdown(text, options = {}) {
         };
 
         if (dropCapStyle === 'gradient') {
+          // Illuminált kézirat stílus – gazdag arany-réz-borostyán gradiens,
+          // erős ragyogással és finom árnyékkal
           styleObj = {
             ...styleObj,
-            background: 'linear-gradient(135deg, #fbbf24 0%, #d97706 60%, #92400e 100%)',
+            background: 'linear-gradient(135deg, #fff7a1 0%, #fbbf24 25%, #d97706 55%, #92400e 80%, #fbbf24 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
-            filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.18))',
+            filter: 'drop-shadow(0 2px 4px rgba(120,53,15,0.45)) drop-shadow(0 0 8px rgba(251,191,36,0.35))',
           };
         } else if (dropCapStyle === 'box') {
+          // Díszes arany keret – dupla szegély, belső fény, domború hatás
           styleObj = {
             ...styleObj,
-            color: dropCapColor || '#b45309',
-            border: `1.5px solid ${dropCapColor || '#d97706'}`,
-            background: dropCapBg || 'rgba(217, 119, 6, 0.08)',
-            borderRadius: 5,
-            padding: '3px 8px 3px 8px',
+            color: dropCapColor || '#7c2d12',
+            border: `2.5px double ${dropCapColor || '#d97706'}`,
+            background: dropCapBg || 'linear-gradient(145deg, #fffbeb 0%, #fef3c7 40%, #fde68a 100%)',
+            borderRadius: 7,
+            padding: '4px 10px 4px 10px',
             lineHeight: 0.9,
-            boxShadow: '0 2px 6px rgba(0,0,0,0.06)',
+            boxShadow: `0 0 0 1px rgba(180,83,9,0.25), 0 4px 12px rgba(120,53,15,0.3), inset 0 1px 3px rgba(255,255,255,0.7), inset 0 -1px 2px rgba(180,83,9,0.15)`,
+            textShadow: `0 1px 2px rgba(120,53,15,0.2)`,
           };
         } else if (dropCapStyle === 'badge') {
+          // Pecsét/érem stílus – arany gyűrű, belső sugárzó gradiens, fényes felület
           styleObj = {
             ...styleObj,
-            color: dropCapColor || '#ffffff',
-            border: '2px solid #f59e0b',
-            background: dropCapBg || 'linear-gradient(135deg, #b45309 0%, #d97706 100%)',
+            color: dropCapColor || '#fff7ed',
+            border: '3px solid transparent',
+            background: dropCapBg
+              ? `${dropCapBg}`
+              : 'radial-gradient(circle at 35% 35%, #fde68a 0%, #d97706 45%, #92400e 100%)',
+            backgroundClip: 'padding-box',
             borderRadius: '50%',
-            width: '1.25em',
-            height: '1.25em',
+            width: '1.3em',
+            height: '1.3em',
             display: 'inline-flex',
             alignItems: 'center',
             justifyContent: 'center',
             textAlign: 'center',
             lineHeight: 1,
             padding: 0,
-            boxShadow: '0 2px 8px rgba(180,83,9,0.3)',
+            boxShadow: `0 0 0 3px #d97706, 0 0 0 5px #fbbf24, 0 0 0 6px #92400e, 0 6px 18px rgba(120,53,15,0.5), inset 0 2px 4px rgba(255,255,255,0.4)`,
+            textShadow: '0 1px 3px rgba(0,0,0,0.4)',
           };
         } else if (dropCapStyle === 'shadow') {
+          // 3D mély – VÁLTOZATLAN
           styleObj = {
             ...styleObj,
             color: dropCapColor || '#1e1b4b',
             textShadow: '2px 2px 0 #fbbf24, 3px 3px 0 #d97706, 4px 4px 6px rgba(0,0,0,0.15)',
           };
         } else if (dropCapStyle === 'classic') {
+          // Klasszikus könyvtípus – éles metszet, vékony belső árnyék, nemes egyszerűség
           styleObj = {
             ...styleObj,
             color: dropCapColor || '#1e293b',
-            textShadow: 'none',
+            textShadow: `1px 1px 0 rgba(255,255,255,0.6), -1px -1px 0 rgba(0,0,0,0.12), 0 2px 6px rgba(0,0,0,0.18)`,
+            filter: 'drop-shadow(0 1px 1px rgba(0,0,0,0.15))',
           };
         } else {
-          // 'gold' default
+          // 'gold' – préselt arany, mélységi ragyogás
           styleObj = {
             ...styleObj,
             color: dropCapColor || '#b45309',
-            textShadow: '0 1px 3px rgba(180,83,9,0.25), 0 0 1px #78350f',
+            textShadow: `0 1px 0 #fff7a1, 0 -1px 0 #78350f, 1px 0 0 #fde68a, -1px 0 0 #92400e, 0 2px 6px rgba(180,83,9,0.4), 0 0 12px rgba(251,191,36,0.25)`,
           };
         }
 
