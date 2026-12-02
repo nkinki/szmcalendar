@@ -1,5 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
 
+/* ── Díszítő iniciálé fontok ── */
+@font-face { font-family: 'GotikaOrnament'; src: url('/fonts/GotikaOrnament_PERSONAL_USE_ONLY.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'RoseCaps'; src: url('/fonts/mevno1.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'MedievalVictoriana'; src: url('/fonts/mevno2.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'FloralCapitals'; src: url('/fonts/FloralCapitals.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'KanzleiInitialen'; src: url('/fonts/Kanzlei-Initialen.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'OrnamentalInitial'; src: url('/fonts/OrnamentalInitial.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'RoyalInitialen'; src: url('/fonts/RoyalInitialen.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Ruritania'; src: url('/fonts/Ruritania.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'RuritaniaOutline'; src: url('/fonts/Ruritania-Outline.ttf') format('truetype'); font-display: swap; }
+
 :root {
   /* Color Palette - Premium HSL Colors */
   --primary: hsl(265, 85%, 60%);

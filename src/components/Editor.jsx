@@ -1820,17 +1820,36 @@ function RightInspector({
   };
 
   const handleUnifyAllTextStyles = () => {
-    if (!window.confirm('Biztosan egységesíted az ÖSSZES esemény szövegét?\n\n• Sorkizárt igazítás\n• Elegáns arany betűszín (#b45309)\n• Díszes iniciálé átmenet stílusban')) return;
+    if (!window.confirm('Biztosan egységesíted az ÖSSZES esemény iniciálé-beállítását?\n\n• Az aktuális font, szín, méret, stílus mindenhová bemásolódik.')) return;
+
+    // Az aktuálisan kijelölt esemény vagy a layout aktuális beállításait vesszük alapul
+    const srcEvent = selectedEvent || {};
+    const srcLayout = (() => {
+      if (!selectedPageId) return {};
+      const pl = bookData?.pageLayouts?.[selectedPageId];
+      return pl?.elements?.text || pl || {};
+    })();
+
+    const font   = srcLayout.dropCapFont   || srcEvent.dropCapFont   || "'Georgia', serif";
+    const color  = srcLayout.dropCapColor  || srcEvent.dropCapColor  || '#b45309';
+    const size   = srcLayout.dropCapSize   ?? srcEvent.dropCapSize   ?? 3.2;
+    const style  = srcLayout.dropCapStyle  || srcEvent.dropCapStyle  || 'none';
+    const spacin = srcLayout.dropCapSpacing ?? srcEvent.dropCapSpacing ?? 4;
+    const offsetY= srcLayout.dropCapOffsetY ?? srcEvent.dropCapOffsetY ?? 2;
 
     setBookData(prev => {
       const updatedEvents = (prev.events || []).map(ev => ({
         ...ev,
         textAlign: 'justify',
-        textColor: '#b45309',
-        color: '#b45309',
+        textColor: color,
+        color,
         dropCap: true,
-        dropCapStyle: 'gradient',
-        dropCapColor: '#b45309',
+        dropCapFont: font,
+        dropCapColor: color,
+        dropCapSize: size,
+        dropCapStyle: style,
+        dropCapSpacing: spacin,
+        dropCapOffsetY: offsetY,
       }));
 
       const updatedLayouts = { ...(prev.pageLayouts || {}) };
@@ -1844,10 +1863,27 @@ function RightInspector({
               text: {
                 ...cur.elements.text,
                 textAlign: 'justify',
-                color: '#b45309',
+                color,
                 dropCap: true,
-                dropCapStyle: 'gradient',
-                dropCapColor: '#b45309',
+                dropCapFont: font,
+                dropCapColor: color,
+                dropCapSize: size,
+                dropCapStyle: style,
+                dropCapSpacing: spacin,
+                dropCapOffsetY: offsetY,
+              }
+            }
+          };
+        }
+      });
+
+      return {
+        ...prev,
+        events: updatedEvents,
+        pageLayouts: updatedLayouts
+      };
+    });
+  };
               }
             }
           };
@@ -2109,9 +2145,9 @@ function RightInspector({
               fontWeight: 800,
               boxShadow: '0 2px 8px rgba(217,119,6,0.3)'
             }}
-            title="Minden esemény szövegét egységesíti: sorkizárt igazítás, arany betűszín, átmenetes iniciálé"
+            title="Minden cikk iniciálé-beállítását egységesíti az aktuális font/szín/méret alapján"
           >
-            <Sparkles size={16} /> Mindegyik Szöveg Egységesítése
+            <Sparkles size={16} /> Összes cikk egységesítése
           </button>
           {onResetDefault && (
             <button onClick={onResetDefault} style={{ ...btn('secondary', 'md'), justifyContent: 'center', width: '100%' }}>
@@ -2911,9 +2947,9 @@ function RightInspector({
             fontSize: 10.5,
             padding: '7px 10px'
           }}
-          title="Minden esemény szövegének egységesítése: sorkizárt igazítás, arany betűszín, átmenetes iniciálé"
+          title="Minden cikk iniciálé-beállítását egységesíti az aktuális font/szín/méret alapján"
         >
-          <Sparkles size={13} /> Mindegyik Szöveg Egységesítése
+          <Sparkles size={13} /> Összes cikk egységesítése
         </button>
 
         {/* Színek doboz: Betűszín & Háttérszín */}
@@ -3034,35 +3070,18 @@ function RightInspector({
                 </button>
               </div>
 
-              {/* Stílus választó */}
+              {/* 3D stílus gomb */}
               <div>
-                <label style={{ fontSize: 9.5, color: '#cbd5e1', fontWeight: 600, display: 'block', marginBottom: 3 }}>Díszítés & Stílus:</label>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 3 }}>
-                  {[
-                    { id: 'gold', label: '🌟 Arany' },
-                    { id: 'gradient', label: '👑 Átmenet' },
-                    { id: 'box', label: '🔲 Keretes' },
-                    { id: 'badge', label: '⚪ Medál' },
-                    { id: 'shadow', label: '🪨 3D Mély' },
-                    { id: 'classic', label: '✒️ Letisztult' },
-                  ].map(st => {
-                    const isAct = (selectedEvent?.dropCapStyle || 'gradient') === st.id;
-                    return (
-                      <button
-                        key={st.id}
-                        onClick={() => updateEventField('dropCapStyle', st.id)}
-                        style={{
-                          padding: '4px 2px', borderRadius: 5, fontSize: 9.5, fontWeight: isAct ? 700 : 500,
-                          border: isAct ? '1.5px solid #f59e0b' : '1px solid #3730a3',
-                          background: isAct ? '#d97706' : 'rgba(255,255,255,0.04)',
-                          color: isAct ? '#fff' : '#c7d2fe', cursor: 'pointer', textAlign: 'center'
-                        }}
-                      >
-                        {st.label}
-                      </button>
-                    );
-                  })}
-                </div>
+                <label style={{ fontSize: 9.5, color: '#cbd5e1', fontWeight: 600, display: 'block', marginBottom: 3 }}>Stílus:</label>
+                <button
+                  onClick={() => updateEventField('dropCapStyle', (selectedEvent?.dropCapStyle || '') === 'shadow' ? 'none' : 'shadow')}
+                  style={{
+                    padding: '4px 10px', borderRadius: 5, fontSize: 9.5, fontWeight: 700,
+                    border: (selectedEvent?.dropCapStyle || '') === 'shadow' ? '1.5px solid #f59e0b' : '1px solid #3730a3',
+                    background: (selectedEvent?.dropCapStyle || '') === 'shadow' ? '#d97706' : 'rgba(255,255,255,0.04)',
+                    color: (selectedEvent?.dropCapStyle || '') === 'shadow' ? '#fff' : '#c7d2fe', cursor: 'pointer'
+                  }}
+                >🪨 3D Mély árnyék</button>
               </div>
 
               {/* Méret csúszka */}
@@ -3115,10 +3134,23 @@ function RightInspector({
                   onChange={e => updateEventField('dropCapFont', e.target.value)}
                   style={{ ...inputStyle, padding: '3px 6px', fontSize: 10.5 }}
                 >
-                  <option value="'Georgia', serif">Georgia (elegáns könyv)</option>
-                  <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino (ünnepi antikva)</option>
-                  <option value="'Times New Roman', serif">Times New Roman</option>
-                  <option value="'Cinzel', serif">Cinzel (klasszikus kőtábla)</option>
+                  <optgroup label="── Díszes iniciálé fontok ──">
+                    <option value="'GotikaOrnament', serif">🌿 Gotika Ornament (barokk virágos)</option>
+                    <option value="'RoseCaps', serif">🌹 Rose Caps (gótikus rózsa-keret)</option>
+                    <option value="'MedievalVictoriana', serif">⚜️ Medieval Victoriana (viktoriánus)</option>
+                    <option value="'FloralCapitals', serif">🌸 Floral Capitals (virágos tőke)</option>
+                    <option value="'KanzleiInitialen', serif">🖋️ Kanzlei Initialen (gótikus kancellária)</option>
+                    <option value="'OrnamentalInitial', serif">✦ Ornamental Initial (ornamentális)</option>
+                    <option value="'RoyalInitialen', serif">👑 Royal Initialen (királyi)</option>
+                    <option value="'Ruritania', serif">📜 Ruritania (illuminált kézirat)</option>
+                    <option value="'RuritaniaOutline', serif">📜 Ruritania Outline (körvonalas)</option>
+                  </optgroup>
+                  <optgroup label="── Klasszikus fontok ──">
+                    <option value="'Georgia', serif">Georgia (elegáns könyv)</option>
+                    <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino (ünnepi antikva)</option>
+                    <option value="'Times New Roman', serif">Times New Roman</option>
+                    <option value="'Cinzel', serif">Cinzel (klasszikus kőtábla)</option>
+                  </optgroup>
                 </select>
               </div>
 
@@ -3167,9 +3199,9 @@ function RightInspector({
                   border: '1px solid #f59e0b', color: '#fbbf24',
                   fontWeight: 800, fontSize: 10.5, cursor: 'pointer'
                 }}
-                title="Minden esemény szövegét egységesíti: sorkizárt igazítás, arany betűszín, átmenetes iniciálé"
+                title="Minden cikk iniciálé-beállítását egységesíti az aktuális font/szín/méret alapján"
               >
-                <Sparkles size={13} /> Mindegyik Szöveg Egységesítése
+                <Sparkles size={13} /> Összes cikk egységesítése
               </button>
             </div>
           )}
@@ -4055,36 +4087,19 @@ function RightInspector({
                     </button>
                   </div>
 
-                  {/* Stílus választó */}
+                  {/* 3D stílus gomb */}
                   <div>
-                    <label style={{ fontSize: 9, color: '#cbd5e1', fontWeight: 600, display: 'block', marginBottom: 2 }}>Díszítés & Stílus:</label>
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 3 }}>
-                      {[
-                        { id: 'gold', label: '🌟 Arany' },
-                        { id: 'gradient', label: '👑 Átmenet' },
-                        { id: 'box', label: '🔲 Keretes' },
-                        { id: 'badge', label: '⚪ Medál' },
-                        { id: 'shadow', label: '🪨 3D Mély' },
-                        { id: 'classic', label: '✒️ Letisztult' },
-                      ].map(st => {
-                        const isAct = (ev.dropCapStyle || 'gradient') === st.id;
-                        return (
-                          <button
-                            key={st.id}
-                            type="button"
-                            onClick={() => updateSubEvent(ev.id, 'dropCapStyle', st.id)}
-                            style={{
-                              padding: '3px 2px', borderRadius: 4, fontSize: 9, fontWeight: isAct ? 700 : 500,
-                              border: isAct ? '1.5px solid #f59e0b' : '1px solid #3730a3',
-                              background: isAct ? '#d97706' : 'rgba(255,255,255,0.04)',
-                              color: isAct ? '#fff' : '#c7d2fe', cursor: 'pointer', textAlign: 'center'
-                            }}
-                          >
-                            {st.label}
-                          </button>
-                        );
-                      })}
-                    </div>
+                    <label style={{ fontSize: 9, color: '#cbd5e1', fontWeight: 600, display: 'block', marginBottom: 2 }}>Stílus:</label>
+                    <button
+                      type="button"
+                      onClick={() => updateSubEvent(ev.id, 'dropCapStyle', (ev.dropCapStyle || '') === 'shadow' ? 'none' : 'shadow')}
+                      style={{
+                        padding: '3px 10px', borderRadius: 4, fontSize: 9, fontWeight: 700,
+                        border: (ev.dropCapStyle || '') === 'shadow' ? '1.5px solid #f59e0b' : '1px solid #3730a3',
+                        background: (ev.dropCapStyle || '') === 'shadow' ? '#d97706' : 'rgba(255,255,255,0.04)',
+                        color: (ev.dropCapStyle || '') === 'shadow' ? '#fff' : '#c7d2fe', cursor: 'pointer'
+                      }}
+                    >🪨 3D Mély árnyék</button>
                   </div>
 
                   {/* Méret csúszka */}
@@ -4137,29 +4152,42 @@ function RightInspector({
                       onChange={e => updateSubEvent(ev.id, 'dropCapFont', e.target.value)}
                       style={{ ...inputStyle, padding: '2px 5px', fontSize: 10 }}
                     >
-                      <option value="'Georgia', serif">Georgia (elegáns könyv)</option>
-                      <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino (ünnepi antikva)</option>
-                      <option value="'Times New Roman', serif">Times New Roman</option>
-                      <option value="'Cinzel', serif">Cinzel (klasszikus kőtábla)</option>
-                    </select>
-                  </div>
+                  <optgroup label="── Díszes iniciálé fontok ──">
+                    <option value="'GotikaOrnament', serif">🌿 Gotika Ornament (barokk virágos)</option>
+                    <option value="'RoseCaps', serif">🌹 Rose Caps (gótikus rózsa)</option>
+                    <option value="'MedievalVictoriana', serif">⚜️ Medieval Victoriana (viktoriánus)</option>
+                    <option value="'FloralCapitals', serif">🌸 Floral Capitals (virágos tőke)</option>
+                    <option value="'KanzleiInitialen', serif">🖋️ Kanzlei Initialen (gótikus)</option>
+                    <option value="'OrnamentalInitial', serif">✦ Ornamental Initial (ornamentális)</option>
+                    <option value="'RoyalInitialen', serif">👑 Royal Initialen (királyi)</option>
+                    <option value="'Ruritania', serif">📜 Ruritania (illuminált kézirat)</option>
+                    <option value="'RuritaniaOutline', serif">📜 Ruritania Outline (körvonalas)</option>
+                  </optgroup>
+                  <optgroup label="── Klasszikus fontok ──">
+                    <option value="'Georgia', serif">Georgia</option>
+                    <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino</option>
+                    <option value="'Times New Roman', serif">Times New Roman</option>
+                    <option value="'Cinzel', serif">Cinzel</option>
+                  </optgroup>
+                </select>
+              </div>
 
-                  {/* Betűszín */}
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingTop: 2 }}>
-                    <span style={{ fontSize: 9, color: '#fbbf24', fontWeight: 600 }}>Iniciálé szín:</span>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-                      <input
-                        type="color"
-                        value={ev.dropCapColor?.startsWith('#') ? ev.dropCapColor : '#b45309'}
-                        onChange={e => updateSubEvent(ev.id, 'dropCapColor', e.target.value)}
-                        style={{ width: 22, height: 20, borderRadius: 4, border: '1px solid #4338ca', background: 'transparent', cursor: 'pointer', padding: 0 }}
-                        title="Egyedi iniciálé szín választása"
-                      />
-                      <div style={{ display: 'flex', gap: 2 }}>
-                        {[
-                          { c: '#b45309', t: 'Arany' },
-                          { c: '#1e1b4b', t: 'Sötétkék' },
-                          { c: '#991b1b', t: 'Bordó' },
+              {/* Betűszín */}
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingTop: 2 }}>
+                <span style={{ fontSize: 9, color: '#fbbf24', fontWeight: 600 }}>Iniciálé szín:</span>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
+                  <input
+                    type="color"
+                    value={ev.dropCapColor?.startsWith('#') ? ev.dropCapColor : '#b45309'}
+                    onChange={e => updateSubEvent(ev.id, 'dropCapColor', e.target.value)}
+                    style={{ width: 22, height: 20, borderRadius: 4, border: '1px solid #4338ca', background: 'transparent', cursor: 'pointer', padding: 0 }}
+                    title="Egyedi iniciálé szín választása"
+                  />
+                  <div style={{ display: 'flex', gap: 2 }}>
+                    {[
+                      { c: '#b45309', t: 'Arany' },
+                      { c: '#1e1b4b', t: 'Sötétkék' },
+                      { c: '#991b1b', t: 'Bordó' },
                           { c: '#166534', t: 'Zöld' },
                         ].map(item => (
                           <button
@@ -4722,22 +4750,72 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
               </div>
 
               {/* Díszes Iniciálé & Bekezdés behúzás */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
+              {/* ── Oldalszintű iniciálé ki/be + összes egységesítés ── */}
+              <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap' }}>
+                {/* Ezen az oldalon */}
                 <button
                   onClick={() => handleDropCapChange(!hasDropCap)}
                   style={{
+                    flex: '1 1 auto',
                     display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5,
-                    padding: '5px 8px', borderRadius: 6, fontSize: 10.5, fontWeight: 700,
+                    padding: '6px 8px', borderRadius: 6, fontSize: 10.5, fontWeight: 700,
                     border: hasDropCap ? '1.5px solid #f59e0b' : '1px solid #3730a3',
                     background: hasDropCap ? '#d97706' : 'rgba(255,255,255,0.04)',
                     color: hasDropCap ? '#fff' : '#fbbf24',
                     cursor: 'pointer',
                   }}
-                  title={hasDropCap ? "Iniciálé kikapcsolása" : "Díszes kezdőbetű bekapcsolása"}
+                  title={hasDropCap ? "Iniciálé KI ezen az oldalon" : "Iniciálé BE ezen az oldalon"}
                 >
                   <Sparkles size={12} />
-                  <span>Iniciálé</span>
+                  <span>Iniciálé {hasDropCap ? '✓ BE' : '✕ KI'}</span>
                 </button>
+                {/* Összes oldalon BE */}
+                <button
+                  onClick={() => {
+                    setBookData(prev => {
+                      const evs = (prev.events || []).map(ev => ({ ...ev, dropCap: true }));
+                      const lays = { ...(prev.pageLayouts || {}) };
+                      Object.keys(lays).forEach(pid => {
+                        const cur = lays[pid];
+                        if (cur?.elements?.text) lays[pid] = { ...cur, elements: { ...cur.elements, text: { ...cur.elements.text, dropCap: true } } };
+                        else lays[pid] = { ...cur, dropCap: true };
+                      });
+                      return { ...prev, events: evs, pageLayouts: lays };
+                    });
+                  }}
+                  style={{
+                    flex: '0 0 auto',
+                    padding: '6px 8px', borderRadius: 6, fontSize: 10, fontWeight: 700,
+                    border: '1px solid #16a34a', background: 'rgba(22,163,74,0.12)',
+                    color: '#4ade80', cursor: 'pointer',
+                  }}
+                  title="Iniciálé bekapcsolása MINDEN oldalon"
+                >✓ Mind BE</button>
+                {/* Összes oldalon KI */}
+                <button
+                  onClick={() => {
+                    setBookData(prev => {
+                      const evs = (prev.events || []).map(ev => ({ ...ev, dropCap: false }));
+                      const lays = { ...(prev.pageLayouts || {}) };
+                      Object.keys(lays).forEach(pid => {
+                        const cur = lays[pid];
+                        if (cur?.elements?.text) lays[pid] = { ...cur, elements: { ...cur.elements, text: { ...cur.elements.text, dropCap: false } } };
+                        else lays[pid] = { ...cur, dropCap: false };
+                      });
+                      return { ...prev, events: evs, pageLayouts: lays };
+                    });
+                  }}
+                  style={{
+                    flex: '0 0 auto',
+                    padding: '6px 8px', borderRadius: 6, fontSize: 10, fontWeight: 700,
+                    border: '1px solid #dc2626', background: 'rgba(220,38,38,0.1)',
+                    color: '#f87171', cursor: 'pointer',
+                  }}
+                  title="Iniciálé kikapcsolása MINDEN oldalon"
+                >✕ Mind KI</button>
+              </div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
+                <button style={{ display: 'none' }} />{/* spacer */}
 
                 <button
                   onClick={() => handleIndentChange(!hasIndent)}
@@ -4786,35 +4864,18 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
                     </button>
                   </div>
 
-                  {/* Stílus választó */}
+                  {/* 3D stílus gomb */}
                   <div>
-                    <label style={{ fontSize: 9.5, color: '#cbd5e1', fontWeight: 600, display: 'block', marginBottom: 3 }}>Díszítés & Stílus:</label>
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 3 }}>
-                      {[
-                        { id: 'gold', label: '🌟 Arany' },
-                        { id: 'gradient', label: '👑 Átmenet' },
-                        { id: 'box', label: '🔲 Keretes' },
-                        { id: 'badge', label: '⚪ Medál' },
-                        { id: 'shadow', label: '🪨 3D Mély' },
-                        { id: 'classic', label: '✒️ Letisztult' },
-                      ].map(st => {
-                        const isAct = currentDropCapStyle === st.id;
-                        return (
-                          <button
-                            key={st.id}
-                            onClick={() => handleDropCapFieldChange('dropCapStyle', st.id)}
-                            style={{
-                              padding: '4px 2px', borderRadius: 5, fontSize: 9.5, fontWeight: isAct ? 700 : 500,
-                              border: isAct ? '1.5px solid #f59e0b' : '1px solid #3730a3',
-                              background: isAct ? '#d97706' : 'rgba(255,255,255,0.04)',
-                              color: isAct ? '#fff' : '#c7d2fe', cursor: 'pointer', textAlign: 'center'
-                            }}
-                          >
-                            {st.label}
-                          </button>
-                        );
-                      })}
-                    </div>
+                    <label style={{ fontSize: 9.5, color: '#cbd5e1', fontWeight: 600, display: 'block', marginBottom: 3 }}>Stílus:</label>
+                    <button
+                      onClick={() => handleDropCapFieldChange('dropCapStyle', currentDropCapStyle === 'shadow' ? 'none' : 'shadow')}
+                      style={{
+                        padding: '4px 10px', borderRadius: 5, fontSize: 9.5, fontWeight: 700,
+                        border: currentDropCapStyle === 'shadow' ? '1.5px solid #f59e0b' : '1px solid #3730a3',
+                        background: currentDropCapStyle === 'shadow' ? '#d97706' : 'rgba(255,255,255,0.04)',
+                        color: currentDropCapStyle === 'shadow' ? '#fff' : '#c7d2fe', cursor: 'pointer'
+                      }}
+                    >🪨 3D Mély árnyék</button>
                   </div>
 
                   {/* Méret csúszka */}
@@ -5001,9 +5062,9 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
                   border: '1px solid #f59e0b', color: '#fbbf24',
                   fontWeight: 800, fontSize: 10.5, cursor: 'pointer'
                 }}
-                title="Minden esemény szövegét egységesíti: sorkizárt igazítás, arany betűszín, átmenetes iniciálé"
+                title="Minden cikk iniciálé-beállítását egységesíti az aktuális font/szín/méret alapján"
               >
-                <Sparkles size={13} /> Mindegyik Szöveg Egységesítése
+                <Sparkles size={13} /> Összes cikk egységesítése
               </button>
             </div>
           )}
