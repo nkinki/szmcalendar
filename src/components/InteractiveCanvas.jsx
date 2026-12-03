@@ -655,7 +655,7 @@ export default function InteractiveCanvas({
                                   const dropDefaults = {
                                     dropCapStyle: 'gradient',
                                     dropCapSize: 3.2,
-                                    dropCapSpacing: 0,
+                                    dropCapSpacing: 1,
                                     dropCapOffsetY: 2,
                                     dropCapFont: "'MedievalVictoriana', serif",
                                     dropCapColor: '#b45309',

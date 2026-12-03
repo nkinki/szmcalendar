@@ -13,7 +13,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -32,7 +32,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -51,7 +51,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -107,7 +107,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -126,7 +126,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -314,7 +314,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -526,7 +526,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -570,7 +570,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -662,7 +662,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -1060,7 +1060,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -1542,7 +1542,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -1664,7 +1664,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -1690,7 +1690,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -1740,7 +1740,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -2120,7 +2120,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -2170,7 +2170,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -2202,7 +2202,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -2696,7 +2696,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -2715,7 +2715,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -2969,7 +2969,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3055,7 +3055,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3105,7 +3105,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3251,7 +3251,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3355,7 +3355,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3741,7 +3741,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3797,7 +3797,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3937,7 +3937,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -3993,7 +3993,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4313,7 +4313,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4339,7 +4339,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4365,7 +4365,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4415,7 +4415,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4663,7 +4663,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4755,7 +4755,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4799,7 +4799,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -4951,7 +4951,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -5445,7 +5445,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -5477,7 +5477,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -5503,7 +5503,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -5949,7 +5949,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6173,7 +6173,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6241,7 +6241,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6387,7 +6387,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6413,7 +6413,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6595,7 +6595,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6795,7 +6795,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6814,7 +6814,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -6833,7 +6833,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7027,7 +7027,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7053,7 +7053,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7181,7 +7181,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7200,7 +7200,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7304,7 +7304,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7330,7 +7330,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7349,7 +7349,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7393,7 +7393,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7412,7 +7412,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7431,7 +7431,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7475,7 +7475,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7645,7 +7645,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7815,7 +7815,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7943,7 +7943,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -7981,7 +7981,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8037,7 +8037,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8069,7 +8069,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8095,7 +8095,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8373,7 +8373,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8573,7 +8573,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8592,7 +8592,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8780,7 +8780,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8799,7 +8799,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8831,7 +8831,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8850,7 +8850,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8869,7 +8869,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8901,7 +8901,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -8920,7 +8920,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9018,7 +9018,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9037,7 +9037,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9063,7 +9063,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9251,7 +9251,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9481,7 +9481,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9531,7 +9531,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9550,7 +9550,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9654,7 +9654,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9673,7 +9673,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9729,7 +9729,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -9869,7 +9869,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10051,7 +10051,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10070,7 +10070,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10096,7 +10096,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10115,7 +10115,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10231,7 +10231,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10317,7 +10317,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10427,7 +10427,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10675,7 +10675,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10893,7 +10893,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10912,7 +10912,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10931,7 +10931,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10969,7 +10969,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -10995,7 +10995,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11014,7 +11014,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11033,7 +11033,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11052,7 +11052,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11071,7 +11071,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11090,7 +11090,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11116,7 +11116,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11135,7 +11135,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11161,7 +11161,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11180,7 +11180,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11199,7 +11199,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11225,7 +11225,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11275,7 +11275,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11319,7 +11319,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11417,7 +11417,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11436,7 +11436,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11455,7 +11455,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11481,7 +11481,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11500,7 +11500,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11519,7 +11519,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11538,7 +11538,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11557,7 +11557,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11576,7 +11576,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11638,7 +11638,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11664,7 +11664,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11738,7 +11738,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11776,7 +11776,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11820,7 +11820,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11906,7 +11906,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -11932,7 +11932,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12042,7 +12042,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12134,7 +12134,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12196,7 +12196,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12222,7 +12222,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12314,7 +12314,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12340,7 +12340,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12378,7 +12378,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12397,7 +12397,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12423,7 +12423,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12539,7 +12539,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12558,7 +12558,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12710,7 +12710,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12760,7 +12760,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12779,7 +12779,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12798,7 +12798,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12860,7 +12860,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12916,7 +12916,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12935,7 +12935,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12954,7 +12954,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -12998,7 +12998,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13017,7 +13017,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13049,7 +13049,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13093,7 +13093,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13125,7 +13125,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13247,7 +13247,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13266,7 +13266,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13346,7 +13346,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13438,7 +13438,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13644,7 +13644,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13670,7 +13670,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13858,7 +13858,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13884,7 +13884,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13903,7 +13903,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13953,7 +13953,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -13972,7 +13972,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14184,7 +14184,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14480,7 +14480,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14499,7 +14499,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14518,7 +14518,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14544,7 +14544,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14744,7 +14744,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14920,7 +14920,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -14982,7 +14982,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15001,7 +15001,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15027,7 +15027,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15113,7 +15113,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15132,7 +15132,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15151,7 +15151,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15177,7 +15177,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15196,7 +15196,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15246,7 +15246,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15265,7 +15265,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15387,7 +15387,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15413,7 +15413,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15432,7 +15432,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15830,7 +15830,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15849,7 +15849,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15868,7 +15868,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15912,7 +15912,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15931,7 +15931,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15950,7 +15950,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -15976,7 +15976,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16068,7 +16068,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16274,7 +16274,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16293,7 +16293,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16312,7 +16312,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16344,7 +16344,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16363,7 +16363,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16389,7 +16389,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16408,7 +16408,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16427,7 +16427,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16446,7 +16446,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16496,7 +16496,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16606,7 +16606,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16625,7 +16625,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16651,7 +16651,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16683,7 +16683,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16709,7 +16709,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16728,7 +16728,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16754,7 +16754,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16834,7 +16834,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -16866,7 +16866,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17048,7 +17048,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17086,7 +17086,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17238,7 +17238,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17306,7 +17306,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17338,7 +17338,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17357,7 +17357,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17533,7 +17533,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17685,7 +17685,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17704,7 +17704,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17730,7 +17730,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17756,7 +17756,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17782,7 +17782,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17916,7 +17916,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17935,7 +17935,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17961,7 +17961,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -17980,7 +17980,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18150,7 +18150,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18218,7 +18218,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18316,7 +18316,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18342,7 +18342,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18361,7 +18361,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18380,7 +18380,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18406,7 +18406,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18456,7 +18456,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18854,7 +18854,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18873,7 +18873,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18892,7 +18892,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18918,7 +18918,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18937,7 +18937,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -18956,7 +18956,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19276,7 +19276,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19295,7 +19295,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19314,7 +19314,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19333,7 +19333,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19395,7 +19395,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19414,7 +19414,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19476,7 +19476,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19676,7 +19676,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19695,7 +19695,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19721,7 +19721,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19807,7 +19807,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19917,7 +19917,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19936,7 +19936,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -19986,7 +19986,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20078,7 +20078,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20104,7 +20104,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20130,7 +20130,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20312,7 +20312,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20331,7 +20331,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20459,7 +20459,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20845,7 +20845,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -20864,7 +20864,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21172,7 +21172,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21582,7 +21582,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21601,7 +21601,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21620,7 +21620,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21639,7 +21639,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21658,7 +21658,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21677,7 +21677,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21703,7 +21703,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21855,7 +21855,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21881,7 +21881,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -21900,7 +21900,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22028,7 +22028,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22078,7 +22078,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22116,7 +22116,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22280,7 +22280,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22336,7 +22336,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22355,7 +22355,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22411,7 +22411,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22467,7 +22467,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22493,7 +22493,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22561,7 +22561,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22749,7 +22749,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22768,7 +22768,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22787,7 +22787,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22806,7 +22806,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22825,7 +22825,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -22941,7 +22941,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23057,7 +23057,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23095,7 +23095,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23133,7 +23133,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23339,7 +23339,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23419,7 +23419,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23438,7 +23438,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23482,7 +23482,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23501,7 +23501,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23593,7 +23593,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23649,7 +23649,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -23736,7 +23736,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -23788,7 +23788,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -23934,7 +23934,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -24002,7 +24002,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -24082,7 +24082,7 @@
     "dropCapStyle": "gradient",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -24138,7 +24138,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24226,7 +24226,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24284,7 +24284,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24390,7 +24390,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24424,7 +24424,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24493,7 +24493,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24551,7 +24551,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24657,7 +24657,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24715,7 +24715,7 @@
     "dropCapStyle": "box",
     "dropCapColor": "#b45309",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": "",
@@ -24744,7 +24744,7 @@
     "title": "",
     "imageWidthPercent": 55,
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -24814,7 +24814,7 @@
     "imageWidthPercent": 59,
     "title": "",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -24883,7 +24883,7 @@
     "dropCapColor": "#b45309",
     "title": "",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -24929,7 +24929,7 @@
     "title": "",
     "imageWidthPercent": 58,
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapBg": ""
@@ -25096,7 +25096,7 @@
     "dropCap": true,
     "dropCapStyle": "box",
     "dropCapSize": 3.2,
-    "dropCapSpacing": 0,
+    "dropCapSpacing": 1,
     "dropCapOffsetY": 2,
     "dropCapFont": "'MedievalVictoriana', serif",
     "dropCapColor": "#b45309",
