@@ -671,10 +671,10 @@ export function EventContent({ event, bookData }) {
   const dropCap = event.dropCap !== undefined ? Boolean(event.dropCap) : true;
   const dropCapColor = event.dropCapColor || '#b45309';
   const dropCapSize = event.dropCapSize ?? 3.2;
-  const dropCapSpacing = event.dropCapSpacing ?? 4;
+  const dropCapSpacing = event.dropCapSpacing ?? -2;
   const dropCapOffsetY = event.dropCapOffsetY ?? 2;
   const dropCapStyle = event.dropCapStyle || 'gradient';
-  const dropCapFont = event.dropCapFont || "'RoseCaps', serif";
+  const dropCapFont = event.dropCapFont || "'MedievalVictoriana', serif";
   const dropCapBg = event.dropCapBg;
   const indent = Boolean(event.indent);
   const paragraphSpacing = event.paragraphSpacing ?? true;

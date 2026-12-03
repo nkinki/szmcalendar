@@ -133,9 +133,9 @@ export function applyUnifiedTextStyles(events) {
     dropCapStyle: ev.dropCapStyle || 'gradient',
     dropCapColor: ev.dropCapColor || '#b45309',
     dropCapSize: ev.dropCapSize !== undefined ? ev.dropCapSize : 3.2,
-    dropCapSpacing: ev.dropCapSpacing !== undefined ? ev.dropCapSpacing : 4,
+    dropCapSpacing: ev.dropCapSpacing !== undefined ? ev.dropCapSpacing : -2,
     dropCapOffsetY: ev.dropCapOffsetY !== undefined ? ev.dropCapOffsetY : 2,
-    dropCapFont: ev.dropCapFont || "'RoseCaps', serif",
+    dropCapFont: ev.dropCapFont || "'MedievalVictoriana', serif",
     dropCapBg: ev.dropCapBg !== undefined ? ev.dropCapBg : '',
   }));
 }
@@ -149,10 +149,10 @@ export function renderMarkdown(text, options = {}) {
     dropCap = true,
     dropCapColor = '#b45309',
     dropCapSize = 3.2,
-    dropCapSpacing = 4,
+    dropCapSpacing = -2,
     dropCapOffsetY = 2,
     dropCapStyle = 'none',
-    dropCapFont = "'RoseCaps', serif",
+    dropCapFont = "'MedievalVictoriana', serif",
     dropCapBg = '',
     indent = false,
     paragraphSpacing = true,
@@ -207,10 +207,10 @@ export function renderMarkdown(text, options = {}) {
         dropCapUsed = true;
 
         const sizeEm = Number(dropCapSize) || 3.2;
-        const spacingPx = Number(dropCapSpacing) || 4;
-        const offsetPx = Number(dropCapOffsetY) || 2;
+        const spacingPx = (dropCapSpacing !== undefined && dropCapSpacing !== null && dropCapSpacing !== '' && Number.isFinite(Number(dropCapSpacing))) ? Number(dropCapSpacing) : -2;
+        const offsetPx = (dropCapOffsetY !== undefined && dropCapOffsetY !== null && dropCapOffsetY !== '' && Number.isFinite(Number(dropCapOffsetY))) ? Number(dropCapOffsetY) : 2;
         const isBadge = dropCapStyle === 'badge';
-        const fontStr = dropCapFont || "'RoseCaps', serif";
+        const fontStr = dropCapFont || "'MedievalVictoriana', serif";
         const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania|Uncial Antiqua/i.test(fontStr);
         const isFloralCapitals = /FloralCapitals/i.test(fontStr);
         // A FloralCapitals betűképének kisebb a cap-height aránya, ezért arányosan nagyítjuk, hogy egységes legyen a többivel
@@ -227,7 +227,7 @@ export function renderMarkdown(text, options = {}) {
           WebkitFontSmoothing: 'antialiased',
           marginRight: `${spacingPx}px`,
           marginTop: `${offsetPx}px`,
-          padding: isOrnamentFont ? '2px 6px 2px 2px' : '2px 4px 2px 0',
+          padding: '2px 0 2px 0',
           userSelect: 'none',
         };
 
