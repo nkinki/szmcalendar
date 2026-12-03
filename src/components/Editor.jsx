@@ -1802,7 +1802,7 @@ function RightInspector({
     const defaults = {
       dropCapStyle: 'gradient',
       dropCapSize: 3.2,
-      dropCapSpacing: -2,
+      dropCapSpacing: 0,
       dropCapOffsetY: 2,
       dropCapFont: "'MedievalVictoriana', serif",
       dropCapColor: '#b45309',
@@ -1834,7 +1834,7 @@ function RightInspector({
     const color  = srcLayout.dropCapColor  || srcEvent.dropCapColor  || '#b45309';
     const size   = srcLayout.dropCapSize   ?? srcEvent.dropCapSize   ?? 3.2;
     const style  = srcLayout.dropCapStyle  || srcEvent.dropCapStyle  || 'none';
-    const spacin = srcLayout.dropCapSpacing ?? srcEvent.dropCapSpacing ?? -2;
+    const spacin = srcLayout.dropCapSpacing ?? srcEvent.dropCapSpacing ?? 0;
     const offsetY= srcLayout.dropCapOffsetY ?? srcEvent.dropCapOffsetY ?? 2;
 
     setBookData(prev => {
@@ -3109,11 +3109,11 @@ function RightInspector({
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 9.5, color: '#cbd5e1' }}>
                   <span>Távolság a szövegtől (közelebb/távolabb):</span>
-                  <span style={{ color: '#fbbf24', fontWeight: 700 }}>{selectedEvent?.dropCapSpacing ?? -2} px</span>
+                  <span style={{ color: '#fbbf24', fontWeight: 700 }}>{selectedEvent?.dropCapSpacing ?? 0} px</span>
                 </div>
                 <input
                   type="range" min="-16" max="32" step="1"
-                  value={selectedEvent?.dropCapSpacing ?? -2}
+                  value={selectedEvent?.dropCapSpacing ?? 0}
                   onChange={e => updateEventField('dropCapSpacing', Number(e.target.value))}
                   style={{ width: '100%', accentColor: '#f59e0b' }}
                 />
@@ -3642,7 +3642,7 @@ function RightInspector({
           dropCap: true,
           dropCapStyle: 'gradient',
           dropCapSize: 3.2,
-          dropCapSpacing: -2,
+          dropCapSpacing: 0,
           dropCapOffsetY: 2,
           dropCapFont: "'MedievalVictoriana', serif",
           dropCapColor: '#b45309',
@@ -4135,11 +4135,11 @@ function RightInspector({
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 9, color: '#cbd5e1' }}>
                       <span>Távolság a szövegtől:</span>
-                      <span style={{ color: '#fbbf24', fontWeight: 700 }}>{ev.dropCapSpacing ?? -2} px</span>
+                      <span style={{ color: '#fbbf24', fontWeight: 700 }}>{ev.dropCapSpacing ?? 0} px</span>
                     </div>
                     <input
                       type="range" min="-16" max="32" step="1"
-                      value={ev.dropCapSpacing ?? -2}
+                      value={ev.dropCapSpacing ?? 0}
                       onChange={e => updateSubEvent(ev.id, 'dropCapSpacing', Number(e.target.value))}
                       style={{ width: '100%', accentColor: '#f59e0b' }}
                     />
@@ -4473,7 +4473,7 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
   const hasIndent = Boolean(layout.indent ?? selectedEvent?.indent);
   const currentDropCapColor = layout.dropCapColor || selectedEvent?.dropCapColor || '#b45309';
   const currentDropCapSize = layout.dropCapSize ?? selectedEvent?.dropCapSize ?? 3.2;
-  const currentDropCapSpacing = layout.dropCapSpacing ?? selectedEvent?.dropCapSpacing ?? -2;
+  const currentDropCapSpacing = layout.dropCapSpacing ?? selectedEvent?.dropCapSpacing ?? 0;
   const currentDropCapOffsetY = layout.dropCapOffsetY ?? selectedEvent?.dropCapOffsetY ?? 2;
   const currentDropCapStyle = layout.dropCapStyle || selectedEvent?.dropCapStyle || 'gradient';
   const currentDropCapFont = layout.dropCapFont || selectedEvent?.dropCapFont || "'MedievalVictoriana', serif";
@@ -4492,7 +4492,7 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
     const defaults = {
       dropCapStyle: 'gradient',
       dropCapSize: 3.2,
-      dropCapSpacing: -2,
+      dropCapSpacing: 0,
       dropCapOffsetY: 2,
       dropCapFont: "'MedievalVictoriana', serif",
       dropCapColor: '#b45309',
@@ -5931,7 +5931,7 @@ function EventContent({ page, event, bookData }) {
         const dropCap = event.dropCap !== undefined ? Boolean(event.dropCap) : (textBox.dropCap !== undefined ? Boolean(textBox.dropCap) : true);
         const dropCapColor = event.dropCapColor || textBox.dropCapColor || '#b45309';
         const dropCapSize = event.dropCapSize ?? textBox.dropCapSize ?? 3.2;
-        const dropCapSpacing = event.dropCapSpacing ?? textBox.dropCapSpacing ?? -2;
+        const dropCapSpacing = event.dropCapSpacing ?? textBox.dropCapSpacing ?? 0;
         const dropCapOffsetY = event.dropCapOffsetY ?? textBox.dropCapOffsetY ?? 2;
         const dropCapStyle = event.dropCapStyle || textBox.dropCapStyle || 'gradient';
         const dropCapFont = event.dropCapFont || textBox.dropCapFont;
@@ -6017,7 +6017,7 @@ function HalfEventCard({ event, bookData, onSelect, isSelected, maxImages = 4, s
   const dropCap = event.dropCap !== undefined ? Boolean(event.dropCap) : true;
   const dropCapColor = event.dropCapColor || '#b45309';
   const dropCapSize = event.dropCapSize ?? 3.2;
-  const dropCapSpacing = event.dropCapSpacing ?? -2;
+  const dropCapSpacing = event.dropCapSpacing ?? 0;
   const dropCapOffsetY = event.dropCapOffsetY ?? 2;
   const dropCapStyle = event.dropCapStyle || 'gradient';
   const dropCapFont = event.dropCapFont || "'MedievalVictoriana', serif";
