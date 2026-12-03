@@ -5934,7 +5934,7 @@ function EventContent({ page, event, bookData }) {
         const dropCapSpacing = event.dropCapSpacing ?? textBox.dropCapSpacing ?? 1;
         const dropCapOffsetY = event.dropCapOffsetY ?? textBox.dropCapOffsetY ?? 2;
         const dropCapStyle = event.dropCapStyle || textBox.dropCapStyle || 'gradient';
-        const dropCapFont = event.dropCapFont || textBox.dropCapFont;
+        const dropCapFont = event.dropCapFont || textBox.dropCapFont || "'MedievalVictoriana', serif";
         const dropCapBg = event.dropCapBg || textBox.dropCapBg;
         const indent = Boolean(event.indent ?? textBox.indent);
         const paragraphSpacing = event.paragraphSpacing ?? true;
@@ -5984,7 +5984,7 @@ function EventContent({ page, event, bookData }) {
                 scrollbarWidth: 'none',
                 msOverflowStyle: 'none',
               }}>
-                {renderMarkdown(body, { dropCap, dropCapColor, dropCapSize, dropCapSpacing, dropCapOffsetY, dropCapStyle, dropCapFont, dropCapBg, indent, paragraphSpacing })}
+                {renderMarkdown(body, { dropCap, dropCapColor, dropCapSize, dropCapSpacing, dropCapOffsetY, dropCapStyle, dropCapFont, dropCapBg, indent, paragraphSpacing, lineHeight: event.lineHeight || 1.7 })}
               </div>
             )}
           </div>
@@ -6131,7 +6131,7 @@ function HalfEventCard({ event, bookData, onSelect, isSelected, maxImages = 4, s
           msOverflowStyle: 'none',
           boxSizing: 'border-box',
         }}>
-          {renderMarkdown(body || event.text, { dropCap, dropCapColor, dropCapSize, dropCapSpacing, dropCapOffsetY, dropCapStyle, dropCapFont, dropCapBg, indent, paragraphSpacing })}
+          {renderMarkdown(body || event.text, { dropCap, dropCapColor, dropCapSize, dropCapSpacing, dropCapOffsetY, dropCapStyle, dropCapFont, dropCapBg, indent, paragraphSpacing, lineHeight: event.lineHeight ? Math.min(1.45, event.lineHeight) : 1.35 })}
         </div>
       </div>
     </div>

@@ -156,6 +156,7 @@ export function renderMarkdown(text, options = {}) {
     dropCapBg = '',
     indent = false,
     paragraphSpacing = true,
+    lineHeight = 1.4,
   } = (typeof options === 'object' && options !== null ? options : {});
 
   const parseInline = (line, keyPrefix) => {
@@ -208,13 +209,17 @@ export function renderMarkdown(text, options = {}) {
 
         const sizeEm = Number(dropCapSize) || 3.2;
         const spacingPx = (dropCapSpacing !== undefined && dropCapSpacing !== null && dropCapSpacing !== '' && Number.isFinite(Number(dropCapSpacing))) ? Number(dropCapSpacing) : 1;
-        const offsetPx = (dropCapOffsetY !== undefined && dropCapOffsetY !== null && dropCapOffsetY !== '' && Number.isFinite(Number(dropCapOffsetY))) ? Number(dropCapOffsetY) : 2;
+        const baseOffsetPx = (dropCapOffsetY !== undefined && dropCapOffsetY !== null && dropCapOffsetY !== '' && Number.isFinite(Number(dropCapOffsetY))) ? Number(dropCapOffsetY) : 2;
+        const lh = Number(lineHeight) || 1.4;
+        // Nagyobb sorköznél (pl. egylapos nézet 1.7) az iniciálé arányosan magasabb legyen és igazodjon az első sor tetejéhez
+        const lineScale = lh > 1.45 ? Math.min(1.28, lh / 1.38) : 1;
+        const offsetPx = baseOffsetPx + (lh > 1.45 ? Math.round((lh - 1.38) * 8) : 0);
         const isBadge = dropCapStyle === 'badge';
         const fontStr = dropCapFont || "'MedievalVictoriana', serif";
         const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania|Uncial Antiqua/i.test(fontStr);
         const isFloralCapitals = /FloralCapitals/i.test(fontStr);
         // A FloralCapitals betűképének kisebb a cap-height aránya, ezért arányosan nagyítjuk, hogy egységes legyen a többivel
-        const effectiveSizeEm = isFloralCapitals ? +(sizeEm * 1.35).toFixed(2) : sizeEm;
+        const effectiveSizeEm = +(sizeEm * lineScale * (isFloralCapitals ? 1.35 : 1)).toFixed(2);
 
         // Alap stílus — díszes iniciálé fontoknál TILOS a fontWeight: 900 (faux-bold összemossa a díszítést!)
         let styleObj = {

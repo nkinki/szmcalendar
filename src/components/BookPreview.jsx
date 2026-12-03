@@ -737,7 +737,7 @@ export function EventContent({ event, bookData }) {
             flex: '1 1 0', minHeight: 0, overflowY: 'auto',
             scrollbarWidth: 'none', msOverflowStyle: 'none',
           }}>
-            {renderMarkdown(body, { dropCap, dropCapColor, dropCapSize, dropCapSpacing, dropCapOffsetY, dropCapStyle, dropCapFont, dropCapBg, indent, paragraphSpacing })}
+            {renderMarkdown(body, { dropCap, dropCapColor, dropCapSize, dropCapSpacing, dropCapOffsetY, dropCapStyle, dropCapFont, dropCapBg, indent, paragraphSpacing, lineHeight: event.lineHeight || 1.55 })}
           </div>
         )}
       </div>
