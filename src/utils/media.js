@@ -226,10 +226,12 @@ export function renderMarkdown(text, options = {}) {
 
         if (dropCapStyle === 'shadow') {
           // 3D mély – változatlan
+          // 3D mély – betű mindig krémfehér, árnyékok adják a mélységet
+          const c = dropCapColor || '#b45309';
           styleObj = {
             ...styleObj,
-            color: dropCapColor !== '#b45309' ? dropCapColor : '#fff8e7',
-            textShadow: '1px 1px 0 #92400e, 2px 2px 0 #b45309, 3px 3px 0 #d97706, 4px 4px 0 #f59e0b, 5px 5px 8px rgba(0,0,0,0.35)',
+            color: '#fff8e7',
+            textShadow: `1px 1px 0 ${c}, 2px 2px 0 rgba(0,0,0,0.5), 3px 3px 0 ${c}, 4px 4px 0 rgba(0,0,0,0.4), 5px 5px 10px rgba(0,0,0,0.5)`,
           };
         } else if (dropCapStyle === 'badge') {
           // Medál (kör)
