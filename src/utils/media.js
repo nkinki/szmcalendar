@@ -210,28 +210,33 @@ export function renderMarkdown(text, options = {}) {
         const spacingPx = Number(dropCapSpacing) || 4;
         const offsetPx = Number(dropCapOffsetY) || 2;
         const isBadge = dropCapStyle === 'badge';
+        const fontStr = dropCapFont || "'Georgia', serif";
+        const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania/i.test(fontStr);
 
-        // Alap stílus
+        // Alap stílus — díszes iniciálé fontoknál TILOS a fontWeight: 900 (faux-bold összemossa a díszítést!)
         let styleObj = {
           float: 'left',
           fontSize: `${sizeEm}em`,
-          lineHeight: isBadge ? '1.15' : '0.85',
-          fontFamily: dropCapFont || "'Georgia', serif",
-          fontWeight: 900,
+          lineHeight: isBadge ? '1.15' : (isOrnamentFont ? '0.95' : '0.88'),
+          fontFamily: fontStr,
+          fontWeight: isOrnamentFont ? 400 : 700,
+          fontSynthesis: 'none',
+          WebkitFontSmoothing: 'antialiased',
           marginRight: `${spacingPx}px`,
           marginTop: `${offsetPx}px`,
-          padding: '2px 4px 2px 0',
+          padding: isOrnamentFont ? '2px 6px 2px 2px' : '2px 4px 2px 0',
           userSelect: 'none',
         };
 
         if (dropCapStyle === 'shadow') {
-          // 3D mély – változatlan
-          // 3D mély – betű mindig krémfehér, árnyékok adják a mélységet
+          // 3D árnyék — éles, jól olvasható betűszín + tiszta mélységárnyék (nem tömi be a díszes betűt)
           const c = dropCapColor || '#b45309';
           styleObj = {
             ...styleObj,
-            color: '#fff8e7',
-            textShadow: `1px 1px 0 ${c}, 2px 2px 0 rgba(0,0,0,0.5), 3px 3px 0 ${c}, 4px 4px 0 rgba(0,0,0,0.4), 5px 5px 10px rgba(0,0,0,0.5)`,
+            color: c,
+            textShadow: isOrnamentFont
+              ? '1px 1px 0 rgba(255,255,255,0.7), 2px 3px 5px rgba(30,27,75,0.28)'
+              : '1px 1px 0 rgba(255,255,255,0.85), 2px 2px 0 rgba(180,83,9,0.28), 3px 4px 6px rgba(0,0,0,0.22)',
           };
         } else if (dropCapStyle === 'badge') {
           // Medál (kör)
