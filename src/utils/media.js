@@ -212,12 +212,15 @@ export function renderMarkdown(text, options = {}) {
         const isBadge = dropCapStyle === 'badge';
         const fontStr = dropCapFont || "'RoseCaps', serif";
         const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania|Uncial Antiqua/i.test(fontStr);
+        const isFloralCapitals = /FloralCapitals/i.test(fontStr);
+        // A FloralCapitals betűképének kisebb a cap-height aránya, ezért arányosan nagyítjuk, hogy egységes legyen a többivel
+        const effectiveSizeEm = isFloralCapitals ? +(sizeEm * 1.35).toFixed(2) : sizeEm;
 
         // Alap stílus — díszes iniciálé fontoknál TILOS a fontWeight: 900 (faux-bold összemossa a díszítést!)
         let styleObj = {
           float: 'left',
-          fontSize: `${sizeEm}em`,
-          lineHeight: isBadge ? '1.15' : (isOrnamentFont ? '0.95' : '0.88'),
+          fontSize: `${effectiveSizeEm}em`,
+          lineHeight: isBadge ? '1.15' : (isFloralCapitals ? '0.82' : (isOrnamentFont ? '0.95' : '0.88')),
           fontFamily: fontStr,
           fontWeight: isOrnamentFont ? 400 : 700,
           fontSynthesis: 'none',
