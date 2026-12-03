@@ -211,8 +211,8 @@ export function renderMarkdown(text, options = {}) {
         const spacingPx = (dropCapSpacing !== undefined && dropCapSpacing !== null && dropCapSpacing !== '' && Number.isFinite(Number(dropCapSpacing))) ? Number(dropCapSpacing) : 1;
         const baseOffsetPx = (dropCapOffsetY !== undefined && dropCapOffsetY !== null && dropCapOffsetY !== '' && Number.isFinite(Number(dropCapOffsetY))) ? Number(dropCapOffsetY) : 2;
         const lh = Number(lineHeight) || 1.4;
-        // Nagyobb sorköznél (pl. egylapos nézet 1.7) az iniciálé arányosan magasabb legyen és igazodjon az első sor tetejéhez
-        const lineScale = lh > 1.45 ? Math.min(1.28, lh / 1.38) : 1;
+        // Egységesen hangsúlyos alapméret a 2-es elrendezésnél is (1.23x), nagyobb sorköznél arányosan skálázva
+        const lineScale = lh > 1.45 ? Math.min(1.28, lh / 1.38) : 1.23;
         const offsetPx = baseOffsetPx + (lh > 1.45 ? Math.round((lh - 1.38) * 8) : 0);
         const isBadge = dropCapStyle === 'badge';
         const fontStr = dropCapFont || "'MedievalVictoriana', serif";
