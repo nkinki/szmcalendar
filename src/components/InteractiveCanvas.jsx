@@ -657,7 +657,7 @@ export default function InteractiveCanvas({
                                     dropCapSize: 3.2,
                                     dropCapSpacing: 4,
                                     dropCapOffsetY: 2,
-                                    dropCapFont: "'Georgia', serif",
+                                    dropCapFont: "'RoseCaps', serif",
                                     dropCapColor: '#b45309',
                                     dropCapBg: ''
                                   };

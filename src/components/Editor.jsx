@@ -1804,7 +1804,7 @@ function RightInspector({
       dropCapSize: 3.2,
       dropCapSpacing: 4,
       dropCapOffsetY: 2,
-      dropCapFont: "'Georgia', serif",
+      dropCapFont: "'RoseCaps', serif",
       dropCapColor: '#b45309',
       dropCapBg: ''
     };
@@ -1830,7 +1830,7 @@ function RightInspector({
       return pl?.elements?.text || pl || {};
     })();
 
-    const font   = srcLayout.dropCapFont   || srcEvent.dropCapFont   || "'Georgia', serif";
+    const font   = srcLayout.dropCapFont   || srcEvent.dropCapFont   || "'RoseCaps', serif";
     const color  = srcLayout.dropCapColor  || srcEvent.dropCapColor  || '#b45309';
     const size   = srcLayout.dropCapSize   ?? srcEvent.dropCapSize   ?? 3.2;
     const style  = srcLayout.dropCapStyle  || srcEvent.dropCapStyle  || 'none';
@@ -3117,7 +3117,7 @@ function RightInspector({
               <div>
                 <label style={{ fontSize: 9.5, color: '#cbd5e1', fontWeight: 600 }}>Iniciálé betűtípus:</label>
                 <select
-                  value={selectedEvent?.dropCapFont || "'Georgia', serif"}
+                  value={selectedEvent?.dropCapFont || "'RoseCaps', serif"}
                   onChange={e => updateEventField('dropCapFont', e.target.value)}
                   style={{ ...inputStyle, padding: '3px 6px', fontSize: 10.5 }}
                 >
@@ -3616,7 +3616,7 @@ function RightInspector({
           dropCapSize: 3.2,
           dropCapSpacing: 4,
           dropCapOffsetY: 2,
-          dropCapFont: "'Georgia', serif",
+          dropCapFont: "'RoseCaps', serif",
           dropCapColor: '#b45309',
           dropCapBg: ''
         } : ev)
@@ -4135,7 +4135,7 @@ function RightInspector({
                   <div>
                     <label style={{ fontSize: 9, color: '#cbd5e1', fontWeight: 600 }}>Iniciálé betűtípus:</label>
                     <select
-                      value={ev.dropCapFont || "'Georgia', serif"}
+                      value={ev.dropCapFont || "'RoseCaps', serif"}
                       onChange={e => updateSubEvent(ev.id, 'dropCapFont', e.target.value)}
                       style={{ ...inputStyle, padding: '2px 5px', fontSize: 10 }}
                     >
@@ -4440,7 +4440,7 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
   const currentDropCapSpacing = layout.dropCapSpacing ?? selectedEvent?.dropCapSpacing ?? 4;
   const currentDropCapOffsetY = layout.dropCapOffsetY ?? selectedEvent?.dropCapOffsetY ?? 2;
   const currentDropCapStyle = layout.dropCapStyle || selectedEvent?.dropCapStyle || 'gradient';
-  const currentDropCapFont = layout.dropCapFont || selectedEvent?.dropCapFont || "'Georgia', serif";
+  const currentDropCapFont = layout.dropCapFont || selectedEvent?.dropCapFont || "'RoseCaps', serif";
 
   const handleDropCapFieldChange = (field, val) => {
     updateLayout(field, val);
@@ -4458,7 +4458,7 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
       dropCapSize: 3.2,
       dropCapSpacing: 4,
       dropCapOffsetY: 2,
-      dropCapFont: "'Georgia', serif",
+      dropCapFont: "'RoseCaps', serif",
       dropCapColor: '#b45309',
       dropCapBg: ''
     };
@@ -5963,7 +5963,7 @@ function HalfEventCard({ event, bookData, onSelect, isSelected, maxImages = 4, s
   const dropCapSpacing = event.dropCapSpacing ?? 4;
   const dropCapOffsetY = event.dropCapOffsetY ?? 2;
   const dropCapStyle = event.dropCapStyle || 'gradient';
-  const dropCapFont = event.dropCapFont || "'Georgia', serif";
+  const dropCapFont = event.dropCapFont || "'RoseCaps', serif";
   const dropCapBg = event.dropCapBg;
   const indent = Boolean(event.indent);
   const paragraphSpacing = event.paragraphSpacing ?? true;

@@ -674,7 +674,7 @@ export function EventContent({ event, bookData }) {
   const dropCapSpacing = event.dropCapSpacing ?? 4;
   const dropCapOffsetY = event.dropCapOffsetY ?? 2;
   const dropCapStyle = event.dropCapStyle || 'gradient';
-  const dropCapFont = event.dropCapFont || "'Georgia', serif";
+  const dropCapFont = event.dropCapFont || "'RoseCaps', serif";
   const dropCapBg = event.dropCapBg;
   const indent = Boolean(event.indent);
   const paragraphSpacing = event.paragraphSpacing ?? true;

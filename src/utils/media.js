@@ -135,7 +135,7 @@ export function applyUnifiedTextStyles(events) {
     dropCapSize: ev.dropCapSize !== undefined ? ev.dropCapSize : 3.2,
     dropCapSpacing: ev.dropCapSpacing !== undefined ? ev.dropCapSpacing : 4,
     dropCapOffsetY: ev.dropCapOffsetY !== undefined ? ev.dropCapOffsetY : 2,
-    dropCapFont: ev.dropCapFont || "'Georgia', serif",
+    dropCapFont: ev.dropCapFont || "'RoseCaps', serif",
     dropCapBg: ev.dropCapBg !== undefined ? ev.dropCapBg : '',
   }));
 }
@@ -152,7 +152,7 @@ export function renderMarkdown(text, options = {}) {
     dropCapSpacing = 4,
     dropCapOffsetY = 2,
     dropCapStyle = 'none',
-    dropCapFont = "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    dropCapFont = "'RoseCaps', serif",
     dropCapBg = '',
     indent = false,
     paragraphSpacing = true,
@@ -210,7 +210,7 @@ export function renderMarkdown(text, options = {}) {
         const spacingPx = Number(dropCapSpacing) || 4;
         const offsetPx = Number(dropCapOffsetY) || 2;
         const isBadge = dropCapStyle === 'badge';
-        const fontStr = dropCapFont || "'Georgia', serif";
+        const fontStr = dropCapFont || "'RoseCaps', serif";
         const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania/i.test(fontStr);
 
         // Alap stílus — díszes iniciálé fontoknál TILOS a fontWeight: 900 (faux-bold összemossa a díszítést!)
