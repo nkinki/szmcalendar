@@ -133,7 +133,7 @@ export function applyUnifiedTextStyles(events) {
     dropCapStyle: ev.dropCapStyle || 'gradient',
     dropCapColor: ev.dropCapColor || '#b45309',
     dropCapSize: ev.dropCapSize !== undefined ? ev.dropCapSize : 3.2,
-    dropCapSpacing: ev.dropCapSpacing !== undefined ? ev.dropCapSpacing : 1,
+    dropCapSpacing: ev.dropCapSpacing !== undefined ? ev.dropCapSpacing : 2,
     dropCapOffsetY: ev.dropCapOffsetY !== undefined ? ev.dropCapOffsetY : 2,
     dropCapFont: ev.dropCapFont || "'MedievalVictoriana', serif",
     dropCapBg: ev.dropCapBg !== undefined ? ev.dropCapBg : '',
@@ -149,7 +149,7 @@ export function renderMarkdown(text, options = {}) {
     dropCap = true,
     dropCapColor = '#b45309',
     dropCapSize = 3.2,
-    dropCapSpacing = 1,
+    dropCapSpacing = 2,
     dropCapOffsetY = 2,
     dropCapStyle = 'none',
     dropCapFont = "'MedievalVictoriana', serif",
@@ -208,7 +208,7 @@ export function renderMarkdown(text, options = {}) {
         dropCapUsed = true;
 
         const sizeEm = Number(dropCapSize) || 3.2;
-        const spacingPx = (dropCapSpacing !== undefined && dropCapSpacing !== null && dropCapSpacing !== '' && Number.isFinite(Number(dropCapSpacing))) ? Number(dropCapSpacing) : 1;
+        const spacingPx = (dropCapSpacing !== undefined && dropCapSpacing !== null && dropCapSpacing !== '' && Number.isFinite(Number(dropCapSpacing))) ? Number(dropCapSpacing) : 2;
         const baseOffsetPx = (dropCapOffsetY !== undefined && dropCapOffsetY !== null && dropCapOffsetY !== '' && Number.isFinite(Number(dropCapOffsetY))) ? Number(dropCapOffsetY) : 2;
         const lh = Number(lineHeight) || 1.4;
         // Egységesen hangsúlyos alapméret a 2-es elrendezésnél is (1.23x), nagyobb sorköznél arányosan skálázva
