@@ -1884,19 +1884,6 @@ function RightInspector({
       };
     });
   };
-              }
-            }
-          };
-        }
-      });
-
-      return {
-        ...prev,
-        events: updatedEvents,
-        pageLayouts: updatedLayouts
-      };
-    });
-  };
 
   // Ha custom szöveg elem van kijelölve → megmutatjuk a tulajdonságait bármelyik oldaltípusnál
   if (selectedElemId?.includes('custom_text')) {
