@@ -211,7 +211,7 @@ export function renderMarkdown(text, options = {}) {
         const offsetPx = Number(dropCapOffsetY) || 2;
         const isBadge = dropCapStyle === 'badge';
         const fontStr = dropCapFont || "'RoseCaps', serif";
-        const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania/i.test(fontStr);
+        const isOrnamentFont = /GotikaOrnament|RoseCaps|MedievalVictoriana|FloralCapitals|KanzleiInitialen|OrnamentalInitial|RoyalInitialen|Ruritania|Uncial Antiqua/i.test(fontStr);
 
         // Alap stílus — díszes iniciálé fontoknál TILOS a fontWeight: 900 (faux-bold összemossa a díszítést!)
         let styleObj = {

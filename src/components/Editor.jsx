@@ -1937,13 +1937,23 @@ function RightInspector({
           <select value={elem.fontFamily || "'Inter', sans-serif"}
             onChange={e => updateProp('fontFamily', e.target.value)}
             style={{ ...inputStyle, padding: '6px 8px' }}>
-            <option value="'Inter', sans-serif">Inter (modern)</option>
-            <option value="'Georgia', serif">Georgia (talpas)</option>
-            <option value="'Times New Roman', serif">Times New Roman</option>
-            <option value="'Arial', sans-serif">Arial</option>
-            <option value="'Courier New', monospace">Courier New</option>
-            <option value="'Palatino', serif">Palatino (elegáns)</option>
-            <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
+            <optgroup label="── Komoly könyv-betűtípusok ──">
+              <option value="'EB Garamond', serif">EB Garamond (klasszikus könyv)</option>
+              <option value="'Cormorant Garamond', serif">Cormorant Garamond (elegáns)</option>
+              <option value="'Lora', serif">Lora (meleg könyv-serif)</option>
+              <option value="'Merriweather', serif">Merriweather (jól olvasható)</option>
+              <option value="'Playfair Display', serif">Playfair Display (album / címsor)</option>
+              <option value="'Cinzel', serif">Cinzel (ünnepélyes kőtábla)</option>
+            </optgroup>
+            <optgroup label="── Alap betűtípusok ──">
+              <option value="'Inter', sans-serif">Inter (modern)</option>
+              <option value="'Georgia', serif">Georgia (talpas)</option>
+              <option value="'Times New Roman', serif">Times New Roman</option>
+              <option value="'Palatino', serif">Palatino (elegáns)</option>
+              <option value="'Arial', sans-serif">Arial</option>
+              <option value="'Courier New', monospace">Courier New</option>
+              <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
+            </optgroup>
           </select>
 
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
@@ -2069,13 +2079,23 @@ function RightInspector({
               <select value={elem.fontFamily || "'Inter', sans-serif"}
                 onChange={e => updateProp('fontFamily', e.target.value)}
                 style={{ ...inputStyle, padding: '6px 8px' }}>
-                <option value="'Inter', sans-serif">Inter (modern)</option>
-                <option value="'Georgia', serif">Georgia (talpas)</option>
-                <option value="'Times New Roman', serif">Times New Roman</option>
-                <option value="'Arial', sans-serif">Arial</option>
-                <option value="'Courier New', monospace">Courier New (gép)</option>
-                <option value="'Palatino', serif">Palatino (elegáns)</option>
-                <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
+                <optgroup label="── Komoly könyv-betűtípusok ──">
+                  <option value="'EB Garamond', serif">EB Garamond (klasszikus könyv)</option>
+                  <option value="'Cormorant Garamond', serif">Cormorant Garamond (elegáns)</option>
+                  <option value="'Lora', serif">Lora (meleg könyv-serif)</option>
+                  <option value="'Merriweather', serif">Merriweather (jól olvasható)</option>
+                  <option value="'Playfair Display', serif">Playfair Display (album / címsor)</option>
+                  <option value="'Cinzel', serif">Cinzel (ünnepélyes kőtábla)</option>
+                </optgroup>
+                <optgroup label="── Alap betűtípusok ──">
+                  <option value="'Inter', sans-serif">Inter (modern)</option>
+                  <option value="'Georgia', serif">Georgia (talpas)</option>
+                  <option value="'Times New Roman', serif">Times New Roman</option>
+                  <option value="'Palatino', serif">Palatino (elegáns)</option>
+                  <option value="'Arial', sans-serif">Arial</option>
+                  <option value="'Courier New', monospace">Courier New (gép)</option>
+                  <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
+                </optgroup>
               </select>
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
@@ -3121,6 +3141,15 @@ function RightInspector({
                   onChange={e => updateEventField('dropCapFont', e.target.value)}
                   style={{ ...inputStyle, padding: '3px 6px', fontSize: 10.5 }}
                 >
+                  <optgroup label="── Komoly / Könyv-iniciálék (magyar ékezetes) ──">
+                    <option value="'Cinzel Decorative', serif">🏛️ Cinzel Decorative (díszes kőtábla)</option>
+                    <option value="'Cinzel', serif">🏛️ Cinzel (klasszikus kőtábla)</option>
+                    <option value="'Cormorant Garamond', serif">📖 Cormorant Garamond (elegáns könyv)</option>
+                    <option value="'Cormorant Unicase', serif">📖 Cormorant Unicase (ünnepi antikva)</option>
+                    <option value="'Playfair Display', serif">✒️ Playfair Display (magazin / album)</option>
+                    <option value="'EB Garamond', serif">📜 EB Garamond (klasszikus nyomdai)</option>
+                    <option value="'Uncial Antiqua', serif">✝️ Uncial Antiqua (kódex / krónika)</option>
+                  </optgroup>
                   <optgroup label="── Díszes iniciálé fontok ──">
                     <option value="'GotikaOrnament', serif">🌿 Gotika Ornament (barokk virágos)</option>
                     <option value="'RoseCaps', serif">🌹 Rose Caps (gótikus rózsa-keret)</option>
@@ -3136,7 +3165,6 @@ function RightInspector({
                     <option value="'Georgia', serif">Georgia (elegáns könyv)</option>
                     <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino (ünnepi antikva)</option>
                     <option value="'Times New Roman', serif">Times New Roman</option>
-                    <option value="'Cinzel', serif">Cinzel (klasszikus kőtábla)</option>
                   </optgroup>
                 </select>
               </div>
@@ -4139,6 +4167,15 @@ function RightInspector({
                       onChange={e => updateSubEvent(ev.id, 'dropCapFont', e.target.value)}
                       style={{ ...inputStyle, padding: '2px 5px', fontSize: 10 }}
                     >
+                  <optgroup label="── Komoly / Könyv-iniciálék (magyar ékezetes) ──">
+                    <option value="'Cinzel Decorative', serif">🏛️ Cinzel Decorative (díszes kőtábla)</option>
+                    <option value="'Cinzel', serif">🏛️ Cinzel (klasszikus kőtábla)</option>
+                    <option value="'Cormorant Garamond', serif">📖 Cormorant Garamond (elegáns könyv)</option>
+                    <option value="'Cormorant Unicase', serif">📖 Cormorant Unicase (ünnepi antikva)</option>
+                    <option value="'Playfair Display', serif">✒️ Playfair Display (magazin / album)</option>
+                    <option value="'EB Garamond', serif">📜 EB Garamond (klasszikus nyomdai)</option>
+                    <option value="'Uncial Antiqua', serif">✝️ Uncial Antiqua (kódex / krónika)</option>
+                  </optgroup>
                   <optgroup label="── Díszes iniciálé fontok ──">
                     <option value="'GotikaOrnament', serif">🌿 Gotika Ornament (barokk virágos)</option>
                     <option value="'RoseCaps', serif">🌹 Rose Caps (gótikus rózsa)</option>
@@ -4154,7 +4191,6 @@ function RightInspector({
                     <option value="'Georgia', serif">Georgia</option>
                     <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino</option>
                     <option value="'Times New Roman', serif">Times New Roman</option>
-                    <option value="'Cinzel', serif">Cinzel</option>
                   </optgroup>
                 </select>
               </div>
@@ -4915,10 +4951,31 @@ function ElementAdjusterCard({ elemId, layout, updateLayout, onClose, bookData, 
                       onChange={e => handleDropCapFieldChange('dropCapFont', e.target.value)}
                       style={{ ...inputStyle, padding: '3px 6px', fontSize: 10.5 }}
                     >
-                      <option value="'Georgia', serif">Georgia (elegáns könyv)</option>
-                      <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino (ünnepi antikva)</option>
-                      <option value="'Times New Roman', serif">Times New Roman</option>
-                      <option value="'Cinzel', serif">Cinzel (klasszikus kőtábla)</option>
+                      <optgroup label="── Komoly / Könyv-iniciálék (magyar ékezetes) ──">
+                        <option value="'Cinzel Decorative', serif">🏛️ Cinzel Decorative (díszes kőtábla)</option>
+                        <option value="'Cinzel', serif">🏛️ Cinzel (klasszikus kőtábla)</option>
+                        <option value="'Cormorant Garamond', serif">📖 Cormorant Garamond (elegáns könyv)</option>
+                        <option value="'Cormorant Unicase', serif">📖 Cormorant Unicase (ünnepi antikva)</option>
+                        <option value="'Playfair Display', serif">✒️ Playfair Display (magazin / album)</option>
+                        <option value="'EB Garamond', serif">📜 EB Garamond (klasszikus nyomdai)</option>
+                        <option value="'Uncial Antiqua', serif">✝️ Uncial Antiqua (kódex / krónika)</option>
+                      </optgroup>
+                      <optgroup label="── Díszes iniciálé fontok ──">
+                        <option value="'GotikaOrnament', serif">🌿 Gotika Ornament (barokk virágos)</option>
+                        <option value="'RoseCaps', serif">🌹 Rose Caps (gótikus rózsa-keret)</option>
+                        <option value="'MedievalVictoriana', serif">⚜️ Medieval Victoriana (viktoriánus)</option>
+                        <option value="'FloralCapitals', serif">🌸 Floral Capitals (virágos tőke)</option>
+                        <option value="'KanzleiInitialen', serif">🖋️ Kanzlei Initialen (gótikus kancellária)</option>
+                        <option value="'OrnamentalInitial', serif">✦ Ornamental Initial (ornamentális)</option>
+                        <option value="'RoyalInitialen', serif">👑 Royal Initialen (királyi)</option>
+                        <option value="'Ruritania', serif">📜 Ruritania (illuminált kézirat)</option>
+                        <option value="'RuritaniaOutline', serif">📜 Ruritania Outline (körvonalas)</option>
+                      </optgroup>
+                      <optgroup label="── Klasszikus fontok ──">
+                        <option value="'Georgia', serif">Georgia (elegáns könyv)</option>
+                        <option value="'Palatino Linotype', 'Book Antiqua', serif">Palatino (ünnepi antikva)</option>
+                        <option value="'Times New Roman', serif">Times New Roman</option>
+                      </optgroup>
                     </select>
                   </div>
 
