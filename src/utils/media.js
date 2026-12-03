@@ -228,8 +228,8 @@ export function renderMarkdown(text, options = {}) {
           // 3D mély – változatlan
           styleObj = {
             ...styleObj,
-            color: dropCapColor || '#1e1b4b',
-            textShadow: '2px 2px 0 #fbbf24, 3px 3px 0 #d97706, 4px 4px 6px rgba(0,0,0,0.15)',
+            color: dropCapColor !== '#b45309' ? dropCapColor : '#fff8e7',
+            textShadow: '1px 1px 0 #92400e, 2px 2px 0 #b45309, 3px 3px 0 #d97706, 4px 4px 0 #f59e0b, 5px 5px 8px rgba(0,0,0,0.35)',
           };
         } else if (dropCapStyle === 'badge') {
           // Medál (kör)
